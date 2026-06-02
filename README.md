@@ -50,8 +50,8 @@ Please refer to [docs/repository_structure.md](docs/repository_structure.md) for
 ## Installation
 ```bash
 # Clone the repository
-git clone https://github.com/kadam-aditya/biosensor-target-prioritization.git
-cd biosensor-target-prioritization
+git clone https://github.com/thesolarstep/food-biosensor-target-prioritization.git
+cd food-biosensor-target-prioritization
 
 # Create and activate virtual environment
 python -m venv venv
