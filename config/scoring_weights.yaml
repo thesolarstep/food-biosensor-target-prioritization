@@ -1,0 +1,6 @@
+scoring_weights:
+  specificity: 25
+  detectability: 25
+  food_relevance: 20
+  signal_generation_potential: 20
+  literature_support: 10

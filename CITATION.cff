@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+authors:
+- family-names: "ADITYA ANIL"
+  given-names: "KADAM"
+  orcid: "https://orcid.org/0000-0001-9585-8955"
+title: "Framework for Identification of Biosensor Targets in Food Contamination Monitoring"
+version: 1.0.0
+date-released: 2026-06-02
+url: "https://github.com/kadam-aditya/biosensor-target-prioritization"
